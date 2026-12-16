@@ -137,14 +137,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="214.74987807236343" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="214.74987807236343" y="0" width="114.72362871543542" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="329.47350678779884" y="0" width="36.20441115370263" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="365.6779179415015" y="0" width="31.67648793332557" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="397.3544058748271" y="0" width="21.788380345609195" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="419.1427862204363" y="0" width="17.705023655626132" height="8" fill="#00ADD8"/>
-                    <rect mask="url(#languages-bar)" x="436.8478098760624" y="0" width="12.343982705376614" height="8" fill="#4F5D95"/>
-                    <rect mask="url(#languages-bar)" x="449.191792581439" y="0" width="10.808207418561" height="8" fill="#41b883"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="217.74905809189113" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="217.74905809189113" y="0" width="112.70803736806802" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="330.45709545995913" y="0" width="35.33225026955909" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="365.78934572951823" y="0" width="30.911387538393686" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="396.7007332679119" y="0" width="23.42890068843363" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="420.1296339563455" y="0" width="17.27738405682621" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="437.40701801317175" y="0" width="12.045831405813512" height="8" fill="#4F5D95"/>
+                    <rect mask="url(#languages-bar)" x="449.4528494189853" y="0" width="10.547150581014725" height="8" fill="#41b883"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -156,7 +156,7 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>46.68%</div>
+                                <div>47.34%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -167,7 +167,7 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>7.87%</div>
+                                <div>7.68%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -178,7 +178,7 @@
                                 Rust
                             </div>
                             <small>
-                                <div>4.74%</div>
+                                <div>5.09%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -189,7 +189,7 @@
                                 PHP
                             </div>
                             <small>
-                                <div>2.68%</div>
+                                <div>2.62%</div>
                             </small>
                         </div>
                     </section>
@@ -202,7 +202,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>24.94%</div>
+                                <div>24.5%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -213,7 +213,7 @@
                                 HTML
                             </div>
                             <small>
-                                <div>6.89%</div>
+                                <div>6.72%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -224,7 +224,7 @@
                                 Go
                             </div>
                             <small>
-                                <div>3.85%</div>
+                                <div>3.76%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -235,7 +235,7 @@
                                 Vue
                             </div>
                             <small>
-                                <div>2.35%</div>
+                                <div>2.29%</div>
                             </small>
                         </div>
                     </section>
@@ -2249,6 +2249,11 @@
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
                             <g transform="translate(-1.7, 7)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-3.4, 8)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
