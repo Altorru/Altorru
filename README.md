@@ -15,7 +15,7 @@ I build backend systems, automation pipelines, and client-facing web products �
 
 I care about software that actually ships: clear architecture over cleverness, automation over repetition, and measurable outcomes over feature lists. I use AI tooling (Copilot, LLM-assisted prototyping) as a working method, not a headline — it speeds up scaffolding and documentation so I can spend more time on the parts that need judgment.
 
-Currently completing a Bachelor CDA (Concepteur Développeur d'Applications) in alternance, while running an auto-entreprise offering web development and automation for local businesses.
+Currently completing a Master Degree (Software Arcitect and management) in alternance, while running an auto-entreprise offering web development and automation for local businesses.
 
 ---
 
@@ -51,22 +51,6 @@ Currently completing a Bachelor CDA (Concepteur Développeur d'Applications) in 
 ![LLM-assisted](https://img.shields.io/badge/LLM--assisted%20prototyping-412991?style=flat-square&logo=openai&logoColor=white)
 
 > Scope note: this list reflects what I actually use in production and freelance work — some of it (Laravel/Symfony/Nuxt stack, Kubernetes) runs on client projects that aren't public repositories.
-
----
-
-### Featured Work
-
-**VIctory** — Grand Theft Auto VI on Windows (compatibility research)
-An early-stage native Windows runtime for the Xbox Series X|S build, using files supplied by the user. Boot, menus, loading and shader translation work; the world renderer is still incomplete, so this is not yet a playable port. My work focuses on AMD RDNA2 shader lowering to DXIL and cube-array sampling.
-🔗 [Marvisak/VIctory](https://github.com/Marvisak/VIctory) · [my fork](https://github.com/Altorru/VIctory)
-
-**Prestalys** — Marketplace connecting clients with local service providers
-Full-stack web app with production-ready legal pages (CGU, mentions légales, privacy policy) built for RGPD/LCEN compliance.
-*In development — not yet public.*
-
-**hugoviaud.fr** — Freelance web & automation studio
-Website creation, AI-driven automations, and custom business software for local SMEs on Île d'Yeu, backed by a structured prospecting pipeline (Python + n8n + Brevo).
-🔗 [hugoviaud.fr](https://hugoviaud.fr)
 
 ---
 
